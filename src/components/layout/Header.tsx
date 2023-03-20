@@ -4,7 +4,7 @@ import NavButton from '../common/NavButton'
 
 const Header = () => {
   return (
-    <div className='w-100 h-[80px] p-5 bg-[#6320ee]'>
+    <div className='w-100 h-[80px] p-5 bg-[#1b1919]'>
       <div className='container m-auto flex justify-between items-center'>
         <p className='text-3xl'>{`< Dev KJ >`}</p>
         <ul className='flex gap-9 justify-end'>
@@ -20,7 +20,7 @@ const Header = () => {
             <NavButton href='#'>
               <div className='flex items-center gap-2'>
                 <AiOutlineUser />
-                About
+                Home
               </div>
             </NavButton>
           </li>

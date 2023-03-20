@@ -6,8 +6,7 @@ const StyledContainer = styled.div`
   margin: auto;
   display: flex;
   justify-content: center;
-  /* height: calc(100vh - 80px); */
-  height: 100vh;
+  height: calc(100vh - 80px);
   padding: 24px;
 `
 

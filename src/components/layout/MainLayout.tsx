@@ -2,7 +2,7 @@ import { ReactNode, useState } from 'react'
 import styled from 'styled-components'
 import Footer from './Footer'
 import Header from './Header'
-import SideBar from './SideBar'
+// import SideBar from './SideBar'
 
 const StyledContainer = styled.div`
   display: grid;
@@ -16,18 +16,18 @@ const StyledAside = styled.aside`
 
 const MainLayout = (props: { children: ReactNode }) => {
   const { children } = props
-  const [toggle, setToggle] = useState<boolean>(false)
+  // const [toggle, setToggle] = useState<boolean>(false)
 
   return (
     <>
-      {/* <Header /> */}
+      <Header />
       <StyledContainer className='container block md:grid'>
         <StyledAside>
-          <SideBar isLabeled={toggle} handleEnter={() => setToggle(true)} handleLeave={() => setToggle(false)} />
+          {/* <SideBar isLabeled={toggle} handleEnter={() => setToggle(true)} handleLeave={() => setToggle(false)} /> */}
         </StyledAside>
         <main className='container m-auto'>{children}</main>
       </StyledContainer>
-      {/* <Footer /> */}
+      <Footer />
     </>
   )
 }
