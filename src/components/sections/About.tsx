@@ -20,7 +20,7 @@ const SpecialText = styled.span`
 const About = () => {
   const [ref, inView] = useInView();
   return (
-    <StyledContainer id='' className='flex-col-reverse md:flex-row md:h-[calc(100vh-80px)]'>
+    <StyledContainer id='' className='flex-col-reverse md:flex-row md:h-screen'>
       <div className='flex-auto md:w-3/5 text-3xl md:text-7xl text-left flex flex-col justify-center gap-9'>
         <p style={{ whiteSpace: 'pre-line' }}>I'm <SpecialText className='text-4xl md:text-7xl'>Dev KJ</SpecialText>,{"\n"}a <SpecialText>Frontend Developer</SpecialText></p>
         <div className='text-xl'>
