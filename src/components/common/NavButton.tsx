@@ -10,7 +10,7 @@ const NavButton = (props: NavButtonProps) => {
   return (
     <a
       {...rest}
-      className='text-lg hover:text-[#EB8258]'
+      className='hover:text-sienna-400 text-lg'
     >
       {children}
     </a>

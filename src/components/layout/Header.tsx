@@ -3,6 +3,7 @@ import {
   AiOutlineUser,
   AiOutlineFundProjectionScreen,
   AiOutlineHome,
+  AiOutlinePhone,
   AiOutlineContacts,
 } from 'react-icons/ai'
 import { BsGithub, BsBriefcase, BsTelephone } from 'react-icons/bs'
@@ -24,7 +25,8 @@ const Header = () => {
   const [toggle, setToggle] = useState<boolean>(false)
   return (
     <>
-      <nav className='fixed z-10 hidden h-[80px] w-full bg-custom-100 p-5 shadow-lg md:block'>
+      {/* DESKTOP */}
+      <nav className='fixed z-10 hidden h-[80px] w-full bg-mine-shaft p-5 shadow-lg md:block'>
         <div className='container m-auto flex items-center justify-between'>
           <p className='text-3xl font-bold'>{`< Dev KJ >`}</p>
           <ul className='flex justify-end gap-9 font-bold uppercase'>
@@ -38,7 +40,7 @@ const Header = () => {
             </li> */}
             <li>
               <NavButton href='#'>
-                <div className='flex items-center gap-2'>
+                <div className='flex items-center gap-2 text-xs'>
                   <AiOutlineUser size={24} />
                   Home
                 </div>
@@ -46,7 +48,7 @@ const Header = () => {
             </li>
             <li>
               <NavButton href='#projects'>
-                <div className='flex items-center gap-2'>
+                <div className='flex items-center gap-2 text-xs'>
                   <AiOutlineFundProjectionScreen size={24} />
                   Projects
                 </div>
@@ -54,7 +56,7 @@ const Header = () => {
             </li>
             <li>
               <NavButton href='#experience'>
-                <div className='flex items-center gap-2'>
+                <div className='flex items-center gap-2 text-xs'>
                   <AiOutlineContacts size={24} />
                   Experience
                 </div>
@@ -62,8 +64,11 @@ const Header = () => {
             </li>
             <li>
               <NavButton href='#contact'>
-                <div className='flex items-center gap-2'>
-                  <BsTelephone size={18} />
+                <div className='flex items-center gap-2 text-xs'>
+                  <AiOutlinePhone
+                    size={24}
+                    style={{ rotate: '90deg' }}
+                  />
                   Contact
                 </div>
               </NavButton>
@@ -71,12 +76,9 @@ const Header = () => {
           </ul>
         </div>
       </nav>
-      <nav className='z-10 rounded bg-custom-100 px-2 py-2.5 shadow-lg sm:px-4 md:hidden'>
+      {/* MOBILE */}
+      <nav className='z-10 rounded bg-mine-shaft px-2 py-2.5 shadow-lg sm:px-4 md:hidden'>
         <div className='container mx-auto flex flex-wrap items-center justify-between'>
-          {/* <a href="https://flowbite.com/" className="flex items-center">
-            <img src="https://flowbite.com/docs/images/logo.svg" className="h-6 mr-3 sm:h-9" alt="Flowbite Logo" />
-            <span className="self-center text-xl font-semibold whitespace-nowrap text-white">Flowbite</span>
-          </a> */}
           <p className='text-3xl'>{`< Dev KJ >`}</p>
           <button
             data-collapse-toggle='navbar-default'
@@ -106,7 +108,7 @@ const Header = () => {
             className='w-full md:block md:w-auto'
             id='navbar-default'
           >
-            <ul className='md:bg-white md:bg-gray-900 left-1/2 z-10 mt-4 flex -translate-x-2/4 transform flex-col rounded-lg border border-secondary border-opacity-50 bg-custom-100 bg-custom-100 p-4 md:mt-0 md:flex-row md:space-x-8 md:border-0 md:text-sm md:font-medium'>
+            <ul className='md:bg-white md:bg-gray-900 left-1/2 z-10 mt-4 flex -translate-x-2/4 transform flex-col rounded-lg border border-secondary border-opacity-50 bg-mine-shaft bg-mine-shaft p-4 md:mt-0 md:flex-row md:space-x-8 md:border-0 md:text-sm md:font-medium'>
               <li onClick={() => setToggle(false)}>
                 <a
                   href='#'
